@@ -1,0 +1,23 @@
+# 機密情報
+.env
+.env.*
+!.env.example
+
+# 公開しないデータ（記事本文、講義資料、教材インデックス）
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.pdf
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# ログ・OS
+*.log
+.DS_Store
